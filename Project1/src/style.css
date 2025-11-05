@@ -1,0 +1,72 @@
+/** @format */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-family: Arial, Helvetica, sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body::selection {
+  color: greenyellow;
+}
+#box {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(139, 139, 139);
+}
+#box h1 {
+  font-weight: 500;
+  font-size: 12vw;
+  color: aliceblue;
+  position: fixed;
+  z-index: 9;
+}
+
+#cardContanier {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  overflow: hidden;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  left: 0;
+  padding: 10px;
+  z-index: 10;
+}
+.mainCard {
+  height: 300px;
+  width: 250px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgba(114, 112, 112, 0.463);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.profile {
+  height: 120px;
+  width: 120px;
+  background-color: red;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.profile img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.mainCard h1 {
+  font-size: 20px;
+}

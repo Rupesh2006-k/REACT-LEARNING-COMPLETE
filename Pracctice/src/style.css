@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+#box{
+    height: 400px;
+    width: 400px;
+    background-color: orchid;
+    padding: 20px;
+}
+
+/* counter */
+button{
+    padding: 10px 20px;
+    background-color: orange;
+    margin: 10px;
+}
+h1{
+    padding: 20px;
+}

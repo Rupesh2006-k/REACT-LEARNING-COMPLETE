@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    margin: 10px;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+h1{
+    font-size: 5vw;
+    color: orchid;
+}
+button {
+    padding: 10px 20px ;
+    background-color: lightsalmon;
+    border-radius: 10px;
+}

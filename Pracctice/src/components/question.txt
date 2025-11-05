@@ -1,0 +1,75 @@
+🔥 Beginner React Practice Questions
+1. Hello JSX
+Create a component that displays your name, age, and city using JSX.
+Add some inline CSS to style it. ✅
+
+2. Counter App
+Create a counter with increment and decrement buttons.
+Use useState to manage the count. 
+Display the current count.✅
+
+3. Toggle Visibility
+
+Create a button that shows/hides a paragraph.
+
+Use useState to track visibility.
+
+Use conditional rendering ({isVisible && <p>Text</p>}).
+
+4. Color Changer
+
+Add a button that changes the background color of a div randomly on click.
+
+Use a function to generate random colors.
+
+5. Simple Form
+
+Create a form with name and email inputs.
+
+Use useState for two-way binding.
+
+On submit, console.log the values.
+
+6. User Card Component
+
+Create a UserCard component that takes props (name, age, city) and displays it.
+
+Pass data from the parent component.
+
+7. User List (Props Drilling)
+
+Parent component has an array of users.
+
+Map over users to render UserCard for each user.
+
+Add a Delete button in UserCard that removes the user (function passed from parent → child).
+
+8. Todo App (Basic)
+
+Input to add a todo item.
+
+Button to add it to the list (state array).
+
+Render the list dynamically.
+
+Each item has a Delete button.
+
+9. Editable User Card
+
+Extend the User Card:
+
+Add an Edit button to update name or city.
+
+Input fields should show current values (two-way binding).
+
+Update state on save.
+
+10. Nested Components (Props Drilling)
+
+Create 3 components: App → UserList → UserCard.
+
+Pass delete function from App down to UserCard.
+
+Clicking delete removes the user from the list.
+
+Bonus: Add a highlight effect when deleting.

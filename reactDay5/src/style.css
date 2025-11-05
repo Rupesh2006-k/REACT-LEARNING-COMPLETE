@@ -1,0 +1,73 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    background: orchid;
+    width: fit-content;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    background-color: rosybrown;
+}
+
+#box {
+    min-height: 400px;
+    width: 250px;
+    background-color: orchid;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+img {
+    height: 100px;
+    width: 100px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.container {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; /* allow cards to wrap to next line */
+    justify-content: space-between; /* center cards horizontally */
+    padding: 20px;
+    flex-direction: column;
+    background-color: rosybrown;
+}
+#box {
+    min-height: 400px;
+    width: 250px;
+    background-color: orchid;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center; /* better than align-content for centering */
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+img {
+    height: 100px;
+    width: 100px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+

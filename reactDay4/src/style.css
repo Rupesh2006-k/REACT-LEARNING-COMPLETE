@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+nav{
+    padding: 20px 40px;
+    background-color: red;
+    display: flex;
+    color: aliceblue;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+#footer{
+    height: 50px ;
+    width: 100%;
+    text-transform: uppercase;
+    display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+    background-color: orchid;
+    position: absolute;
+    bottom: 0;
+}
